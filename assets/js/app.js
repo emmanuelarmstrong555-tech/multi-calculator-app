@@ -1,0 +1,1 @@
+console.log("Multi Calculator Suite Loaded");
